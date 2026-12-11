@@ -394,6 +394,33 @@
  ],
  "journal": [
   {
+   "id": 3175,
+   "ts": "2026-12-12T01:40:05+05:30",
+   "kind": "ERROR",
+   "symbol": "",
+   "headline": "Review call failed",
+   "detail": "401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages",
+   "payload": "{}"
+  },
+  {
+   "id": 3174,
+   "ts": "2026-12-12T01:40:05+05:30",
+   "kind": "IDLE",
+   "symbol": "",
+   "headline": "Market closed",
+   "detail": "Sat 12 Dec 01:40 IST",
+   "payload": "{}"
+  },
+  {
+   "id": 3173,
+   "ts": "2026-12-12T01:40:05+05:30",
+   "kind": "DATA",
+   "symbol": "",
+   "headline": "Lot sizes from kite",
+   "detail": "224 symbols cached",
+   "payload": "{}"
+  },
+  {
    "id": 3172,
    "ts": "2026-12-11T10:11:40+05:30",
    "kind": "IDLE",
@@ -1443,33 +1470,6 @@
    "kind": "DATA",
    "symbol": "TCS",
    "headline": "TCS: no usable chain",
-   "detail": "provider returned nothing tradable",
-   "payload": "{}"
-  },
-  {
-   "id": 3055,
-   "ts": "2026-12-02T13:05:35.588160+05:30",
-   "kind": "DATA",
-   "symbol": "INFY",
-   "headline": "INFY: no usable chain",
-   "detail": "provider returned nothing tradable",
-   "payload": "{}"
-  },
-  {
-   "id": 3054,
-   "ts": "2026-12-02T13:05:35.588160+05:30",
-   "kind": "DATA",
-   "symbol": "HDFCBANK",
-   "headline": "HDFCBANK: no usable chain",
-   "detail": "provider returned nothing tradable",
-   "payload": "{}"
-  },
-  {
-   "id": 3053,
-   "ts": "2026-12-02T13:05:35.588160+05:30",
-   "kind": "DATA",
-   "symbol": "MIDCPNIFTY",
-   "headline": "MIDCPNIFTY: no usable chain",
    "detail": "provider returned nothing tradable",
    "payload": "{}"
   }
