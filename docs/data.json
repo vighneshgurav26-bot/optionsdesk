@@ -394,6 +394,33 @@
  ],
  "journal": [
   {
+   "id": 3322,
+   "ts": "2026-12-24T16:50:52+05:30",
+   "kind": "ERROR",
+   "symbol": "",
+   "headline": "Review call failed",
+   "detail": "401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages",
+   "payload": "{}"
+  },
+  {
+   "id": 3321,
+   "ts": "2026-12-24T16:50:52+05:30",
+   "kind": "IDLE",
+   "symbol": "",
+   "headline": "Market closed",
+   "detail": "Thu 24 Dec 16:50 IST",
+   "payload": "{}"
+  },
+  {
+   "id": 3320,
+   "ts": "2026-12-24T16:50:52+05:30",
+   "kind": "DATA",
+   "symbol": "",
+   "headline": "Lot sizes from kite",
+   "detail": "224 symbols cached",
+   "payload": "{}"
+  },
+  {
    "id": 3319,
    "ts": "2026-12-24T16:27:36+05:30",
    "kind": "ERROR",
@@ -1444,33 +1471,6 @@
    "symbol": "",
    "headline": "Lot sizes from kite",
    "detail": "224 symbols cached",
-   "payload": "{}"
-  },
-  {
-   "id": 3202,
-   "ts": "2026-12-15T12:53:12+05:30",
-   "kind": "IDLE",
-   "symbol": "",
-   "headline": "No market data this cycle",
-   "detail": "provider blocked or returned nothing",
-   "payload": "{}"
-  },
-  {
-   "id": 3201,
-   "ts": "2026-12-15T12:53:12.091164+05:30",
-   "kind": "DATA",
-   "symbol": "SBIN",
-   "headline": "SBIN: no usable chain",
-   "detail": "provider returned nothing tradable",
-   "payload": "{}"
-  },
-  {
-   "id": 3200,
-   "ts": "2026-12-15T12:53:12.091164+05:30",
-   "kind": "DATA",
-   "symbol": "TCS",
-   "headline": "TCS: no usable chain",
-   "detail": "provider returned nothing tradable",
    "payload": "{}"
   }
  ]
