@@ -394,6 +394,33 @@
  ],
  "journal": [
   {
+   "id": 3379,
+   "ts": "2026-12-31T17:09:08+05:30",
+   "kind": "ERROR",
+   "symbol": "",
+   "headline": "Review call failed",
+   "detail": "401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages",
+   "payload": "{}"
+  },
+  {
+   "id": 3378,
+   "ts": "2026-12-31T17:09:08+05:30",
+   "kind": "IDLE",
+   "symbol": "",
+   "headline": "Market closed",
+   "detail": "Thu 31 Dec 17:09 IST",
+   "payload": "{}"
+  },
+  {
+   "id": 3377,
+   "ts": "2026-12-31T17:09:08+05:30",
+   "kind": "DATA",
+   "symbol": "",
+   "headline": "Lot sizes from kite",
+   "detail": "230 symbols cached",
+   "payload": "{}"
+  },
+  {
    "id": 3376,
    "ts": "2026-12-31T00:10:54+05:30",
    "kind": "ERROR",
@@ -1440,33 +1467,6 @@
   {
    "id": 3260,
    "ts": "2026-12-17T16:23:18+05:30",
-   "kind": "DATA",
-   "symbol": "",
-   "headline": "Lot sizes from kite",
-   "detail": "224 symbols cached",
-   "payload": "{}"
-  },
-  {
-   "id": 3259,
-   "ts": "2026-12-17T16:06:42+05:30",
-   "kind": "ERROR",
-   "symbol": "",
-   "headline": "Review call failed",
-   "detail": "401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages",
-   "payload": "{}"
-  },
-  {
-   "id": 3258,
-   "ts": "2026-12-17T16:06:42+05:30",
-   "kind": "IDLE",
-   "symbol": "",
-   "headline": "Market closed",
-   "detail": "Thu 17 Dec 16:06 IST",
-   "payload": "{}"
-  },
-  {
-   "id": 3257,
-   "ts": "2026-12-17T16:06:42+05:30",
    "kind": "DATA",
    "symbol": "",
    "headline": "Lot sizes from kite",
